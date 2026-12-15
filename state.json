@@ -1,20 +1,20 @@
 {
   "BTCUSDT": {
-    "last_notified_ms": 1797264000000,
-    "last_candle_time_tsi": "2026-12-14 19:00 TS\u0130",
-    "pos": 0,
-    "current_sl": 0.0
+    "last_notified_ms": 1797336000000,
+    "last_candle_time_tsi": "2026-12-15 15:00 TS\u0130",
+    "pos": -1,
+    "current_sl": 47206.4
   },
   "ETHUSDT": {
-    "last_notified_ms": 1797264000000,
-    "last_candle_time_tsi": "2026-12-14 19:00 TS\u0130",
-    "pos": 0,
-    "current_sl": 0.0
+    "last_notified_ms": 1797336000000,
+    "last_candle_time_tsi": "2026-12-15 15:00 TS\u0130",
+    "pos": -1,
+    "current_sl": 1461.68
   },
   "SOLUSDT": {
-    "last_notified_ms": 1797264000000,
-    "last_candle_time_tsi": "2026-12-14 19:00 TS\u0130",
-    "pos": 0,
-    "current_sl": 0.0
+    "last_notified_ms": 1797336000000,
+    "last_candle_time_tsi": "2026-12-15 15:00 TS\u0130",
+    "pos": -1,
+    "current_sl": 58.72
   }
 }
